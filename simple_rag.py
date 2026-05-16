@@ -7,7 +7,7 @@ import numpy as np
 from openai import OpenAI
 from sentence_transformers import SentenceTransformer
 from transformers import AutoModel, AutoTokenizer
-
+from dotenv import load_dotenv
 
 @dataclass
 class SimpleRAG:
@@ -136,9 +136,8 @@ def run_ragas_eval(rag: SimpleRAG, question: str, model: str = "llama-3.3-70b-ve
 
 
 def main():
-    # Use a local file path or URL. Example:
-    # export DOC_SOURCE="https://arxiv.org/pdf/2604.08070"
-    # or export DOC_SOURCE="/full/path/to/file.pdf"
+
+    load_dotenv()
     source = os.getenv("DOC_SOURCE", "").strip()
     if not source:
         raise ValueError("Set DOC_SOURCE to a PDF/Doc path or URL.")
