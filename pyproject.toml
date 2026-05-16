@@ -1,0 +1,17 @@
+[project]
+name = "rag_pipeline_hackai"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    "datasets>=4.8.5",
+    "docling>=2.93.0",
+    "faiss-cpu>=1.13.2",
+    "langchain-groq>=1.1.2",
+    "numpy>=2.4.5",
+    "openai>=2.37.0",
+    "ragas>=0.3.1",
+    "sentence-transformers>=5.5.0",
+    "transformers>=5.8.1",
+]
