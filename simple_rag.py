@@ -161,8 +161,8 @@ def main():
         query = input("\nAsk a question (or 'exit'): ").strip()
         if query.lower() == "exit":
             break
-        print("\nAnswer:\n")
-        print(rag.answer(query))
+        print("\nThiiinking . . .\n")
+        print("\nAnswer:\n", rag.answer(query))
 
 
 if __name__ == "__main__":
